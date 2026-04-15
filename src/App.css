@@ -1,0 +1,110 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #918a7f;
+  min-height: 20vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: rgb(241, 199, 199);
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.card-body{
+  background-color: rgb(248, 235, 219);
+}
+
+.container.card.col-md-5{
+  background-color: rgb(66, 201, 66);
+}
+
+.btn.mt-2.w-100{
+  background-color: rgb(247, 216, 181);
+}
+
+#signup{
+  background-color: rgb(155, 131, 123);
+}
+
+#signupButton{
+  background-color: rgb(102, 86, 86);
+  border: 2px sandybrown;
+  color: rgb(243, 193, 193);
+}
+
+#addproduct{
+  background-color: rgb(155, 131, 123);
+}
+
+#addproductbtn{
+  background-color: rgb(102, 86, 86);
+  color: rgb(243, 193, 193);
+}
+
+#signin{
+  background-color: rgb(155, 131, 123);
+}
+
+#signinbtn{
+  background-color: rgb(102, 86, 86);
+  color: rgb(243, 193, 193);
+}
+
+h1{
+  font-family: cursive;
+  
+}
+
+p{
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+} 
+ #getproducts{
+  background-color: rgb(206, 197, 185);
+ }
+
+ #productname{
+  color: rgb(241, 130, 130);
+ }
+ #productcost{
+  color: rgb(224, 131, 131);
+ }
+
+#purchasebtn{
+  cursor: pointer;
+  background-color: rgb(243, 193, 193);
+}
+#purchasebtn:hover{
+  background-color: rgb(102, 86, 86);
+}
+
+.btn.mx-2{
+  background-color: rgb(102, 86, 86);
+  color: rgb(243, 193, 193);
+}
